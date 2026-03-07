@@ -1,0 +1,42 @@
+name: apr
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy<2
+  - scipy
+  - pandas
+  - scikit-learn
+  - tqdm
+  - requests
+  - termcolor
+  - imageio
+  - imageio-ffmpeg
+  - ffmpeg
+  - fluidsynth
+  - pyfluidsynth
+  - portaudio
+  - pyaudio
+  - glfw
+  - pyopengl
+  - matplotlib
+  - ipython
+  - absl-py
+  - qpsolvers
+  - quadprog
+  - pip:
+      - torch
+      - stable-baselines3
+      - tyro
+      - wandb
+      - dm-control
+      - dm-env
+      - dm-env-wrappers
+      - mujoco
+      - mujoco-utils
+      - gymnasium
+      - note-seq
+      - pretty-midi
